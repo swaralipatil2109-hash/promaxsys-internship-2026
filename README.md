@@ -1,1 +1,1 @@
-# promaxsys-internship-2026
+My name is swarali patil.I am studing in diploma 3rd year from TKIETP warananagar .I am a good in c,c++ and python. To become a skilled Software Developer and build innovative technology solutions.To gain practical industry experience,improve technical skills,work on real world projects,and learn professional teamwork and collaboration
